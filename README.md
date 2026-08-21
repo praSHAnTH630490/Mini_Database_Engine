@@ -1,7 +1,6 @@
-# Mini Database Engine (Java)
+# Mini Database Engine 
 
-A lightweight, in-memory relational database engine written in **pure Java**
-(no external libraries), controlled through an interactive SQL-like command
+A lightweight, in-memory relational database engine written in **Java**, controlled through an interactive SQL-like command
 shell. Built as a mini/academic project to demonstrate core Java and DBMS
 concepts end-to-end — from OOP design to file persistence.
 
@@ -287,4 +286,6 @@ EXIT;   -- or QUIT — leave the shell (unsaved changes are lost unless you SAVE
 
 ## 8. License
 
-Free to use and modify for learning, academic submission, or portfolio purposes.
+Free to use and modify for learning porpose only.
+Created by : prashanth,
+             junior devoloper
