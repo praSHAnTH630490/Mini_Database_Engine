@@ -1,0 +1,10 @@
+target/
+out/
+bin/
+*.iml.bak
+.idea/workspace.xml
+.idea/tasks.xml
+*.class
+*.data
+*.csv
+.DS_Store
